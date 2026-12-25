@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/activescott/four-in-a-row/compare/four-in-a-row-v0.6.0...four-in-a-row-v0.6.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nodemailer to v11 ([#166](https://github.com/activescott/four-in-a-row/issues/166)) ([8099627](https://github.com/activescott/four-in-a-row/commit/8099627850f3fac928f27be176b42dce8a6e5014))
+
 ## [0.6.0](https://github.com/activescott/four-in-a-row/compare/four-in-a-row-v0.5.3...four-in-a-row-v0.6.0) (2026-12-25)
 
 
