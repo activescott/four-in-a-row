@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/activescott/four-in-a-row/compare/four-in-a-row-v0.5.3...four-in-a-row-v0.6.0) (2026-12-25)
+
+
+### Features
+
+* show profile record and awards ([#121](https://github.com/activescott/four-in-a-row/issues/121)) ([aa3cf59](https://github.com/activescott/four-in-a-row/commit/aa3cf5915102d20ed8b659fd76ef1d44ce1d5ad5))
+
 ## [0.5.3](https://github.com/activescott/four-in-a-row/compare/four-in-a-row-v0.5.2...four-in-a-row-v0.5.3) (2026-11-21)
 
 
