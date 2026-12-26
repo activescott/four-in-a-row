@@ -18,6 +18,11 @@
       "description": "pglite 0.6 is Postgres 19 and 0.5.x is Postgres 18, which is what production runs. Remove this rule in the same change that upgrades production's Postgres.",
       "matchPackageNames": ["@electric-sql/pglite"],
       "allowedVersions": "<0.6.0"
+    },
+    {
+      "description": "Prisma is held at 7. Prisma 8 is a new ORM with no `prisma generate` and no `prisma migrate deploy`, so moving to it is a data-layer rewrite, not a bump. Remove this rule once there is a plan for that rewrite and pglite-prisma-adapter supports Prisma 8. See activescott/four-in-a-row#170.",
+      "matchPackageNames": ["prisma", "@prisma/**"],
+      "allowedVersions": "<8"
     }
   ]
 }
